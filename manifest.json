@@ -1,0 +1,20 @@
+{
+  "name": "AVANCE PRO — Gestion des Avances",
+  "short_name": "AVANCE PRO",
+  "description": "Gestion des avances sur salaire et déductions des enseignants en Franc congolais (FC)",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f4c81",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
